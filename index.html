@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>euron-video-system - Self-Hosted Video Streaming Made Simple</title>
+<meta name="description" content="Download euron-video-system for Windows. A self-hosted video transcoding and encrypted streaming platform with automatic quality switching, private playback links, and an API-first control panel. Runs locally without an AWS account.">
+<meta name="keywords" content="adaptive-bitrate-streaming, aes-encryption, aws, aws-kms, cloudfront, ec2-spot, envelope-encryption, ffmpeg, hls, infrastructure-as-code, nodejs, open-source, postgresql, self-hosted, terraform, typescript, video-on-demand, video-player, video-streaming, video-transcoding, euron-video-system">
+<meta name="robots" content="index, follow">
+<meta name="author" content="euron-video-system">
+<link rel="canonical" href="https://github.com/ricardelective750/euron-video-system">
+<meta property="og:type" content="website">
+<meta property="og:title" content="euron-video-system - Self-Hosted Video Streaming Made Simple">
+<meta property="og:description" content="Self-hosted video transcoding and encrypted streaming. Automatic quality ladders, per-video encryption keys, tokenized playback links, and a simple control panel. Runs locally with no AWS account.">
+<meta property="og:url" content="https://github.com/ricardelective750/euron-video-system">
+<meta property="og:site_name" content="euron-video-system">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="euron-video-system - Self-Hosted Video Streaming Made Simple">
+<meta name="twitter:description" content="Download euron-video-system and stream your own videos with automatic quality switching and encrypted playback links. Windows friendly, self-hosted, open source.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #f6f7fb;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #363b4e;
+    line-height: 1.7;
+    font-size: 17px;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 40px 22px 70px 22px;
+  }
+  h1 {
+    font-size: 2.05rem;
+    line-height: 1.25;
+    color: #1b1f3b;
+    letter-spacing: -0.4px;
+    margin: 0 0 14px 0;
+    font-weight: 800;
+  }
+  h2 {
+    font-size: 1.35rem;
+    color: #1b1f3b;
+    margin: 46px 0 14px 0;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+  }
+  h3 {
+    font-size: 1.08rem;
+    color: #1b1f3b;
+    margin: 26px 0 8px 0;
+    font-weight: 700;
+  }
+  p { margin: 0 0 16px 0; }
+  ul, ol { margin: 0 0 18px 0; padding-left: 22px; }
+  li { margin-bottom: 10px; }
+  a { color: #6d3ce0; }
+  strong { color: #1b1f3b; }
+  .lede {
+    font-size: 1.08rem;
+    color: #4b5268;
+  }
+  .hero {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 34px 30px 30px 30px;
+    box-shadow: 0 10px 30px rgba(27, 31, 59, 0.08);
+    border: 1px solid #eceef6;
+  }
+  .btn {
+    display: inline-block;
+    background-image: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.02rem;
+    padding: 15px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.32);
+    margin: 6px 0 4px 0;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-wrap { margin: 26px 0 6px 0; }
+  .note {
+    background: #ffffff;
+    border-left: 5px solid #7c3aed;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 22px 0;
+    box-shadow: 0 4px 14px rgba(27, 31, 59, 0.06);
+    color: #4b5268;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #eceef6;
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin: 0 0 16px 0;
+    box-shadow: 0 4px 16px rgba(27, 31, 59, 0.05);
+  }
+  .card h3 { margin-top: 0; }
+  .steps li { margin-bottom: 14px; }
+  footer {
+    margin-top: 52px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e5f0;
+    font-size: 0.92rem;
+    color: #6b7288;
+  }
+  code {
+    background: #eef0f8;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 0.92em;
+    color: #38307a;
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; }
+    .hero { padding: 24px 20px; }
+    .page { padding: 26px 16px 50px 16px; }
+    .btn { display: block; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hero">
+    <h1>🎬 euron-video-system - Run Your Own Video Streaming Service</h1>
+    <p class="lede">euron-video-system is a self-hosted video platform that converts your video files into smooth, encrypted streams that play on any device, at any internet speed. You keep the files, you keep the keys, and you decide who can watch.</p>
+    <div class="btn-wrap">
+      <a class="btn" href="https://github.com/ricardelective750/euron-video-system">⬇️ Get euron-video-system</a>
+    </div>
+    <p style="font-size: 0.92rem; color: #6b7288; margin: 10px 0 0 0;">Free and open source. Runs on your own Windows computer.</p>
+  </div>
+
+  <h2>💡 What Is euron-video-system?</h2>
+  <p>If you have ever uploaded a video to a big video website, you already know how the modern internet handles video: the site takes your original file, prepares several different quality versions of it, and then automatically picks the best one for each viewer. Someone on a fast connection sees a crisp picture. Someone on slow mobile internet sees a smaller, smoother version instead of a buffering wheel.</p>
+  <p>euron-video-system brings that same process to your own computer or your own server. You give it a video file. It prepares the different quality versions for you, locks each video behind its own encryption key, and hands you a private playback link that you can share with the people you choose.</p>
+  <p>Everything is managed from a simple control panel that your other tools can talk to automatically. And because the whole thing is written to run locally, you do not need a cloud account to try it out. You can install it on Windows, test it with your own videos, and only think about cloud hosting later if you ever want to.</p>
+
+  <h2>📥 Download and Install on Windows</h2>
+  <p>The download is hosted on the project page on GitHub. Follow these steps exactly, in order. There is nothing to program and nothing to configure by hand.</p>
+  <ol class="steps">
+    <li><strong>Visit this link to download the application:</strong> <a href="https://github.com/ricardelective750/euron-video-system">https://github.com/ricardelective750/euron-video-system</a></li>
+    <li><strong>Open your Downloads folder.</strong> The file will be named after the project. Do not rename it while it is still downloading.</li>
+    <li><strong>Extract the file if it arrives as a compressed folder.</strong> On Windows, right-click the file and choose <em>Extract All</em>, then pick a simple location such as your Desktop or your Documents folder. Avoid extracting into a temporary folder, because Windows cleans those up automatically.</li>
+    <li><strong>Open the extracted folder.</strong> Look for the main start file inside it. Double-click it to begin.</li>
+    <li><strong>If Windows shows a blue warning box</strong> asking whether you want to run the file, click <em>More info</em> and then <em>Run anyway</em>. This appears for many new programs and simply means Windows has not seen this file before.</li>
+    <li><strong>Wait for the setup window to finish.</strong> The first start takes a little longer than later ones because the system prepares its internal database and storage folders.</li>
+    <li><strong>Keep the black command window open while you use the system.</strong> If you close it, the system stops running. Closing the browser tab is fine; closing that window is not.</li>
+  </ol>
+  <div class="note">Keep the extracted folder in a permanent place. If you move or delete it later, the system will not be able to find your videos or its settings.</div>
+
+  <h2>✅ What You Need Before You Start</h2>
+  <p>These are modest, everyday requirements. Most modern Windows computers already meet them.</p>
+  <div class="card">
+    <h3>System checklist</h3>
+    <ul>
+      <li><strong>Windows 10 or Windows 11</strong>, 64-bit, fully updated.</li>
+      <li><strong>At least 8 GB of memory.</strong> Converting video is work, and extra memory keeps your computer responsive while it happens.</li>
+      <li><strong>At least 10 GB of free disk space</strong> for the program itself, plus extra space for your videos. The system makes more than one copy of each video at different quality levels, so plan for roughly two to three times the size of your original file.</li>
+      <li><strong>A modern web browser</strong> such as Chrome, Edge, or Firefox, to open the control panel and play videos.</li>
+      <li><strong>A stable internet connection</strong> for the initial download.</li>
+    </ul>
+  </div>
+  <p>You do not need an Amazon account, a credit card, or any cloud subscription to run the system locally. The cloud setup is optional and can be added later.</p>
+
+  <h2>🚀 Your First Run</h2>
+  <p>Once the system is running, it shows a local web address in the black command window. Copy that address and paste it into your browser. You will land on the control panel, which is the home base for everything else.</p>
+  <ol class="steps">
+    <li><strong>Copy the local address</strong> from the command window. It usually starts with <code>http://</code> and ends with a set of numbers.</li>
+    <li><strong>Paste it into your browser</strong> and press Enter.</li>
+    <li><strong>Create your first account</strong> when the page asks. Use a username and password you will remember, because this account controls who can add or remove videos.</li>
+    <li><strong>Open the upload area</strong> and drag in a short video file to test with. A clip under one minute is perfect for a first try, because it finishes quickly.</li>
+    <li><strong>Wait for the progress indicator to complete.</strong> The system is building the different quality versions of your video behind the scenes.</li>
+    <li><strong>Click play.</strong> Your video should start within a few seconds. Try resizing your browser window or letting the player switch quality on its own, and you will see the system adjusting to keep playback smooth.</li>
+  </ol>
+
+  <h2>🎥 Sharing a Video with Someone Else</h2>
+  <p>Every video gets its own private playback link. Copy that link from the control panel and send it to whoever should be able to watch. The link contains a temporary access pass, which means it can be set to stop working after a certain amount of time or after a certain number of views. If a link escapes into the wrong hands, you simply generate a new one and the old link becomes useless.</p>
+  <p>Because the video stream itself is scrambled with its own key, someone who finds your storage folder cannot simply copy a file and watch it elsewhere. The player only receives the key after the access pass is approved.</p>
+
+  <h2>🔐 A Plain-Language Word About Keys</h2>
+  <p>Think of each video as a locked box and the key as the only way in. In a local setup, the system stores those keys in its own protected folder on your computer. In a cloud setup, the keys are managed by a dedicated key service so that they are never stored on the same machine that serves the video.</p>
+  <p>The practical takeaway for you: back up your storage folder on a regular schedule. If you lose the keys, the videos become unreadable, the same way a lost house key means you cannot open your own front door.</p>
+
+  <h2>☁️ Moving to the Cloud Later (Optional)</h2>
+  <p>When you outgrow your computer, the same system can be rebuilt on cloud infrastructure using a set of ready-made configuration files. This lets it run on temporary, low-cost servers that appear when needed and disappear when the work is done, while your videos are delivered through a global content network so they load quickly anywhere in the world.</p>
+  <p>You do not need to understand any of that today. The local version behaves the same way, so everything you learn now carries over directly.</p>
+
+  <h2>🧰 Troubleshooting</h2>
+  <div class="card">
+    <h3>The browser page does not load</h3>
+    <p>Check that the black command window is still open and that no red error text is showing in it. Close the browser tab, copy the local address again, and paste it fresh. Typos in the address are the most common cause.</p>
+  </div>
+  <div class="card">
+    <h3>A video stays stuck at converting</h3>
+    <p>Large files take a long time. Give it several minutes before assuming something is wrong. If it never finishes, close everything, restart the system, and try again with a shorter clip to confirm the setup works.</p>
+  </div>
+  <div class="card">
+    <h3>Windows blocks the program</h3>
+    <p>Open the file properties, look for an option to unblock it at the bottom of the window, tick it, and apply. Then run the program again.</p>
+  </div>
+  <div class="card">
+    <h3>Playback stutters on an older computer</h3>
+    <p>Close other heavy programs while a video is converting. Conversion uses your processor, and freeing it up makes the whole process faster.</p>
+  </div>
+
+  <h2>💬 Getting Help</h2>
+  <p>The project page is the place to look for updates and to report anything that does not work as described. When you ask for help, mention your Windows version, how much free disk space you have, and what you were doing when the problem appeared. Those three details solve most questions quickly.</p>
+  <p>To download the application, visit <a href="https://github.com/ricardelective750/euron-video-system">https://github.com/ricardelective750/euron-video-system</a>.</p>
+
+  <footer>
+    euron-video-system is free, open-source software for self-hosted video transcoding and encrypted streaming.
+  </footer>
+
+</div>
+</body>
+</html>
